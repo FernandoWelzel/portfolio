@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrical Engineer & IC Design Specialist | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of an Electrical Engineer specializing in Integrated Circuit (IC) Design. VLSI, Analog/Digital Design, Verification.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="circuit-bg"></div>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">IC<span class="highlight">.Design</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <p class="hero-greeting">Hello, I'm a</p>
+                <h1 class="hero-title">Integrated Circuit <br><span class="highlight typed-text"></span></h1>
+                <p class="hero-description">
+                    Electrical Engineer specialized in Analog & Digital IC Design.
+                    Merging physics with logic to build the next generation of semiconductors.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract IC Visual implemented in CSS/SVG -->
+                <div class="chip-visual">
+                    <div class="chip-core"></div>
+                    <div class="chip-traces"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="pseudo-image">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            I am a passionate Electrical Engineer with a deep focus on Integrated Circuit Design.
+                            My journey began with a fascination for how microscopic structures drive the modern world.
+                        </p>
+                        <p>
+                            With a strong foundation in semiconductor physics and circuit theory, I specialize in
+                            designing high-performance analog and mixed-signal circuits. I enjoy solving complex
+                            problems at the transistor level and optimizing for power, area, and speed.
+                        </p>
+                        <ul class="about-info">
+                            <li><span>Location:</span> [City, Country]</li>
+                            <li><span>Degree:</span> B.S./M.S. Electrical Engineering</li>
+                            <li><span>Focus:</span> Analog/Mixed-Signal ICs</li>
+                            <li><span>Status:</span> Open to Opportunities</li>
+                        </ul>
+                        <a href="#" class="btn primary-btn download-cv"><i class="fa-solid fa-download"></i> Download
+                            Resume</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Core Competencies</h3>
+                        <div class="skill-tags">
+                            <span>Analog Circuit Design</span>
+                            <span>Digital Logic Design</span>
+                            <span>Mixed-Signal ICs</span>
+                            <span>Layout Design</span>
+                            <span>Sign-off Verification</span>
+                            <span>Power Management</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>EDA Tools</h3>
+                        <div class="skill-tags">
+                            <span>Cadence Virtuoso</span>
+                            <span>Synopsys Design Compiler</span>
+                            <span>Mentor Graphics Calibre</span>
+                            <span>SPICE Simulation</span>
+                            <span>Verilog / SystemVerilog</span>
+                            <span>MATLAB / Simulink</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Programming & Scripting</h3>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>Tcl</span>
+                            <span>C/C++</span>
+                            <span>Shell Scripting</span>
+                            <span>Linux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-bolt project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" target="_blank" title="View Code"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" target="_blank" title="View Details"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Low-Noise Amplifier (LNA)</h3>
+                        <p class="project-desc">
+                            Designed a high-gain, low-noise amplifier for RF applications targeting 2.4GHz standards
+                            using 65nm CMOS process.
+                        </p>
+                        <div class="project-tech">
+                            <span>Cadence Virtuoso</span>
+                            <span>Spectre RF</span>
+                            <span>65nm CMOS</span>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-memory project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">RISC-V Microprocessor</h3>
+                        <p class="project-desc">
+                            Implemented a 5-stage pipelined RISC-V processor core in SystemVerilog. Verified using UVM
+                            testbench.
+                        </p>
+                        <div class="project-tech">
+                            <span>SystemVerilog</span>
+                            <span>UVM</span>
+                            <span>Questasim</span>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-wave-square project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">High-Speed ADC</h3>
+                        <p class="project-desc">
+                            Design and layout of a 10-bit SAR ADC with 100MS/s sampling rate. Optimized for low power
+                            consumption.
+                        </p>
+                        <div class="project-tech">
+                            <span>Matlab</span>
+                            <span>Virtuoso Layout</span>
+                            <span>Mixed-Signal</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-text">
+                    I'm currently looking for new opportunities in IC Design.
+                    Whether you have a question or just want to say hi, my inbox is always open.
+                </p>
+                <div class="contact-details">
+                    <a href="mailto:email@example.com" class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>email@example.com</span>
+                    </a>
+                    <a href="https://linkedin.com/in/FernandoWelzel" class="contact-item" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/yourusername" class="contact-item" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+                <a href="mailto:email@example.com" class="btn primary-btn big-btn">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 <span id="year"></span> Integrated Circuit Portfolio. Built with <i
+                    class="fa-solid fa-code"></i> and Electron Flow.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
